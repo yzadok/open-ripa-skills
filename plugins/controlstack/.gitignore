@@ -1,0 +1,6 @@
+# stack scratch — inbox/outbox files created when a stack is run from examples/
+examples/window-*-in.md
+examples/window-*-out.md
+window-*-in.md
+window-*-out.md
+*.tmp

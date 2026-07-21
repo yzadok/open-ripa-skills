@@ -1,0 +1,12 @@
+{
+  "name": "hiveforge",
+  "description": "Build and run a Claude Code hive: a pool of parallel Claude Code workers, each in its own tmux pane, coordinated through a file-based mailbox. Fan a big goal out across many agents with dispatch, spawn, worker-loop, and watch.",
+  "version": "0.1.0",
+  "author": {
+    "name": "RIPA"
+  },
+  "homepage": "https://github.com/yzadok/open-ripa-skills",
+  "repository": "https://github.com/yzadok/open-ripa-skills",
+  "license": "MIT",
+  "keywords": ["claude-code", "tmux", "orchestration", "agents", "parallel", "hive"]
+}

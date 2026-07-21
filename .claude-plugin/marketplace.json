@@ -1,0 +1,30 @@
+{
+  "name": "open-ripa-skills",
+  "owner": {
+    "name": "RIPA"
+  },
+  "metadata": {
+    "description": "Two composable Claude Code skills for running fleets of agents in tmux. A gift from RIPA.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hiveforge",
+      "source": "./plugins/hiveforge",
+      "description": "Build and run a Claude Code hive: a pool of parallel workers in tmux panes, coordinated through a file-based mailbox (dispatch, spawn, worker-loop, watch).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "orchestration",
+      "tags": ["tmux", "agents", "parallel", "orchestration"]
+    },
+    {
+      "name": "controlstack",
+      "source": "./plugins/controlstack",
+      "description": "Drive Claude Code across tmux via Remote Control: spawn persistent windows, script them with send-keys, observe with capture-pane, and run control stacks of parallel workers.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "orchestration",
+      "tags": ["tmux", "remote-control", "sessions", "agents"]
+    }
+  ]
+}

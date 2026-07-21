@@ -1,0 +1,5 @@
+# demo scratch — recreated fresh by examples/fanout-demo/run.sh
+examples/fanout-demo/_run/
+# default mailbox dir if a hive is run from scripts/
+scripts/mailbox/
+*.tmp

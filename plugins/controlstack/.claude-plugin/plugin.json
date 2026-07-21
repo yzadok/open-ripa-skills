@@ -1,0 +1,12 @@
+{
+  "name": "controlstack",
+  "description": "Drive Claude Code across tmux via Remote Control: spawn long-lived agent windows, script them with send-keys, observe them with capture-pane, and compose them into control stacks of parallel workers coordinated through files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "RIPA"
+  },
+  "homepage": "https://github.com/yzadok/open-ripa-skills",
+  "repository": "https://github.com/yzadok/open-ripa-skills",
+  "license": "MIT",
+  "keywords": ["claude-code", "tmux", "remote-control", "send-keys", "capture-pane", "sessions"]
+}
